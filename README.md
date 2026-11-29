@@ -45,7 +45,7 @@ class Aradhana:
         self.gpa         = 8.88
         self.stack       = [
             "HTML", "CSS", "JavaScript",
-             "Python", "C"
+             "Python", "C" ,"Java", "React", "Flask", "MongoDB"
         ]
         self.currently_learning = [
             "Advanced Frontend Frameworks",
